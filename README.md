@@ -1296,6 +1296,8 @@ journalctl -u abdulbasit-paneld -u abdulbasit-ws -u abdulbasit-session-enforcer 
 
 ## License and responsibility
 
+Original project code and documentation are available under the [MIT License](LICENSE). Third-party components remain subject to their respective licenses. The following operational responsibilities are guidance for deploying and operating the software, not additional restrictions on the MIT license.
+
 The server owner is responsible for:
 
 - local laws and provider terms,
