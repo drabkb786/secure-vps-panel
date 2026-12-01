@@ -91,7 +91,7 @@ jobs:
         run: python scripts/static-audit.py
       - name: Bash syntax
         run: bash -n install.sh menu.sh scripts/*.sh scripts/tunnel-shell
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Dashboard JavaScript syntax
